@@ -1,0 +1,14 @@
+name = "jsp-000031-fermat-catalan-lean"
+version = "0.1.0"
+defaultTargets = ["Jsp000031Closure"]
+
+[[require]]
+name = "gln"
+git = "https://github.com/constantterm/gln"
+rev = "9924a353b78b2920c20fdf585ae0e302d6206451"
+
+[[lean_lib]]
+name = "Jsp000031FermatCatalanCore"
+
+[[lean_lib]]
+name = "Jsp000031Closure"
